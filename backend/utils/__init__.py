@@ -1,0 +1,1 @@
+"""Shared utilities: LLM client and prompt templates."""
